@@ -1,0 +1,1 @@
+schedule function bingo-blazeandcaves:set_defaults 1t

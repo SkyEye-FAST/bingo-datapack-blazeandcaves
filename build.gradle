@@ -1,0 +1,55 @@
+plugins {
+    id "com.modrinth.minotaur" version "2.+"
+}
+
+tasks.register("clean") {
+	delete 'build'
+}
+
+def datapackFileName = "${project.pack_name} ${project.pack_version}.zip"
+
+tasks.register("datapackCopy", Copy) {
+	from 'data'
+	into 'build/datapack/data/'
+}
+
+tasks.register("datapackPackMcmeta", Copy) {
+	from 'pack.mcmeta'
+	into 'build/datapack/'
+
+	expand(name: project.pack_name, version: project.pack_version)
+}
+
+tasks.register("datapack", Zip) {
+	dependsOn(tasks.datapackCopy, tasks.datapackPackMcmeta)
+	from 'build/datapack'
+	include '*/**'
+	archiveFileName.set(datapackFileName)
+	destinationDirectory.set(file('build'))
+}
+
+tasks.register("build") {
+	dependsOn(tasks.datapack)
+}
+
+tasks.register("assemble") {
+	dependsOn(tasks.build)
+}
+
+modrinth {
+    token = System.getenv("MODRINTH_TOKEN")
+    projectId = project.name.toString()
+    versionNumber = project.pack_version.toString()
+    versionType = "release"
+	changelog = rootProject.file("CHANGELOG.md").text
+    uploadFile = file("build/" + datapackFileName)
+    gameVersions = ["1.20.1", "1.20.4", "1.20.6", "1.21", "1.21.1"]
+    loaders = ["fabric", "quilt"]
+    dependencies {
+        required.project "yet-another-minecraft-bingo"
+        required.project "blazeandcaves-advancements-pack"
+    }
+	syncBodyFrom = rootProject.file("README.md").text
+}
+
+tasks.modrinth.dependsOn(tasks.modrinthSyncBody)
