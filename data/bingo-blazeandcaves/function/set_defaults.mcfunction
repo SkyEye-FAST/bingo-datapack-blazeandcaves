@@ -14,6 +14,4 @@ scoreboard players set super_challenge bac_settings 0
 scoreboard players set milestone bac_settings 0
 
 # Turn off announceAdvancements, as these messages are duplicated by blazeandcaves
-execute in overworld run gamerule announceAdvancements false
-execute in the_nether run gamerule announceAdvancements false
-execute in the_end run gamerule announceAdvancements false
+gamerule announceAdvancements false
