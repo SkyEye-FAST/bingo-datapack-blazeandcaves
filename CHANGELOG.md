@@ -1,1 +1,1 @@
-- First release!
+- Updated to support new advancements in [BAC 1.19.1](https://modrinth.com/datapack/blazeandcaves-advancements-pack/version/1.19.1)!
