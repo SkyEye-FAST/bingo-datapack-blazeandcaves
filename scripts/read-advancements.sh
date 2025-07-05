@@ -1,4 +1,4 @@
-BAC_VERSION="1.17.2"
+BAC_VERSION="1.19.1"
 BAC_FILE=tmp/datapack_$BAC_VERSION.zip
 
 if ! [ -f $BAC_FILE ]; then
@@ -9,7 +9,7 @@ if ! [ -f $BAC_FILE ]; then
 	wget $VERSION_URL -O $BAC_FILE
 fi
 
-for file in $(zipinfo -1 tmp/datapack_1.17.2.zip | grep advancement | grep json | grep -v root.json | grep -v data/minecraft); do
+for file in $(zipinfo -1 $BAC_FILE | grep advancement | grep json | grep -v root.json | grep -v data/minecraft); do
 	IFS='/' read -ra file_arr <<< "$file"
 	file_path=${file_arr[*]:3}
 	file_path=${file_path// //}
