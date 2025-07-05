@@ -1,0 +1,9 @@
+{
+	"filters": [
+		{
+			"id": "blazeandcaves",
+			"name": "BlazeAndCaves",
+			"value": "+blazeandcaves -tedious -uncategorized -unobtainable"
+		}
+	]
+}
