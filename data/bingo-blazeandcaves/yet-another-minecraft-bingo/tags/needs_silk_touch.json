@@ -1,11 +1,23 @@
 {
-	"values": [
-		"blazeandcave:biomes/everybody_loves_ice",
-		"blazeandcave:biomes/thin_ice",
-		"blazeandcave:biomes/spike_ice",
-		"blazeandcave:biomes/thick_ice",
-		"blazeandcave:building/grass_type",
-		"blazeandcave:farming/mega_mushroom",
-		"blazeandcave:mining/amethyst_miner"
-	]
+    "values": [
+        "blazeandcave:animal/nest_quick",
+        "blazeandcave:animal/save_the_turtles",
+        "blazeandcave:biomes/everybody_loves_ice",
+        "blazeandcave:biomes/just_a_sample",
+        "blazeandcave:biomes/no_reefing",
+        "blazeandcave:biomes/spike_ice",
+        "blazeandcave:biomes/thick_ice",
+        "blazeandcave:biomes/thin_ice",
+        "blazeandcave:building/grass_type",
+        "blazeandcave:building/let_there_be_light",
+        "blazeandcave:building/skyblock",
+        "blazeandcave:enchanting/pick_like_silk",
+        "blazeandcave:farming/mega_mushroom",
+        "blazeandcave:mining/amethyst_miner",
+        "blazeandcave:mining/emerald_miner",
+        "blazeandcave:mining/oresome",
+        "blazeandcave:redstone/the_block_of_eternal_screaming",
+        "blazeandcave:redstone/the_incredible_sculk",
+        "blazeandcave:redstone/vibe_check"
+    ]
 }

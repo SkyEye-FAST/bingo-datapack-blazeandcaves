@@ -6,7 +6,7 @@ tasks.register("clean") {
 	delete 'build'
 }
 
-def datapackFileName = "${project.pack_name} ${project.pack_version}.zip"
+def datapackFileName = "Bingo-BlazeandCaves-${project.pack_version}.zip"
 
 tasks.register("datapackCopy", Copy) {
 	from 'data'
@@ -23,7 +23,10 @@ tasks.register("datapackPackMcmeta", Copy) {
 tasks.register("datapack", Zip) {
 	dependsOn(tasks.datapackCopy, tasks.datapackPackMcmeta)
 	from 'build/datapack'
-	include '*/**'
+	from('icon.png') {
+		rename { 'pack.png' }
+	}
+	from 'README.md'
 	archiveFileName.set(datapackFileName)
 	destinationDirectory.set(file('build'))
 }
@@ -43,10 +46,7 @@ modrinth {
     versionType = "release"
 	changelog = rootProject.file("CHANGELOG.md").text
     uploadFile = file("build/" + datapackFileName)
-    gameVersions = [
-		"1.20.1", "1.20.2", "1.20.3", "1.20.4", "1.20.5", "1.20.6",
-		"1.21", "1.21.1", "1.21.2", "1.21.3", "1.21.4", "1.21.5", "1.21.6", "1.21.7"
-	]
+    gameVersions = ["26.3"]
     loaders = ["datapack"]
     dependencies {
         required.project "yet-another-minecraft-bingo"

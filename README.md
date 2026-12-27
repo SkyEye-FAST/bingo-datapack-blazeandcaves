@@ -13,9 +13,13 @@ Screenshot taken with [Complementary Shaders](https://modrinth.com/shader/comple
 
 </small>
 
-To get started, install this datapack alongside BlazeandCave's Advancements. You should then see a "BlazeandCave's" option in the Tier List menu that you can select!
+To get started, install this datapack alongside BlazeandCave's Advancements 1.21.1 and Yet Another Bingo 2.15.1 for Minecraft Java Edition 26.3.
 
-> Alternatively, use the `/bingo tierlist blazeandcaves` command to enable it or set a percentage!
+> In the lobby, run `/bingo filter blazeandcaves` and then `/bingo reroll` to generate a new board.
+
+The preset excludes tedious, uncategorized, and unobtainable goals. To include longer challenges, use `/bingo filter +blazeandcaves -uncategorized -unobtainable`.
+
+The datapack keeps vanilla advancement announcements enabled and disables BlazeandCave's messages and rewards. Resetting statistics between rounds requires the separate Bingo Round Helper mod.
 
 Note that some of BlazeandCave's advancements are intentionally unclear with their descriptions. You may need to reference the [Advancement Documentation](https://bit.ly/bacap_1_17_doc) while playing if you get stuck :)
 
@@ -25,4 +29,4 @@ This tier list was created by Kingswords! (uploaded by fennifith, with permissio
 
 ### Fork
 
-I (Squibs) and Banana have worked on this forked version. I have been given permission to create this fork by both Kingswords and fennifith. Please view the original source on the gitlab version: https://gitlab.com/horrificdev/bingo-datapack-blazeandcaves.
+Squibs and Banana worked on the [GitHub fork](https://github.com/SquibsLand/bingo-datapack-blazeandcaves). Kingswords and fennifith gave Squibs permission to create that fork.
